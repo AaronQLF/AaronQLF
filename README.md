@@ -1,1 +1,1 @@
-Quant finance
+dunno never met the bloke
